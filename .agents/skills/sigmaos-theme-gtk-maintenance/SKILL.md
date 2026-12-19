@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-gtk-maintenance
-description: Maintain SigmaOS-theme-gtk (system): SigmaOS integration for GTK3 theme settings: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-theme-gtk (system): SigmaOS integration for GTK3 theme settings: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-theme-gtk Maintenance & Parity Skill
