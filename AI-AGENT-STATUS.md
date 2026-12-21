@@ -11,13 +11,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(wiki): remove stray .bak migration artifacts (2026-12-20)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: fix build/test gates in wiki staging and agent rules (2026-12-21)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-theme-gtk.git
-- **Unpushed commits:** 1
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** app-manager:theme-gtk
