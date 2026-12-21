@@ -4,7 +4,7 @@ SigmaOS integration for GTK3 theme settings: package management, config deployme
 
 ## Overview
 
-`SigmaOS-theme-gtk` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-theme-gtk` — SigmaOS integration for GTK3 theme settings: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
