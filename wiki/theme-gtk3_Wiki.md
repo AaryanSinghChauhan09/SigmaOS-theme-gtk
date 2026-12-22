@@ -4,7 +4,7 @@ SigmaOS integration for GTK3 theme settings: package management, config deployme
 
 ## Component contract
 
-- **Provides:** app-manager:theme-gtk
+- **Provides:** `app-manager:theme-gtk`
 - **Maturity:** Implemented
 - **Language:** shell
 
